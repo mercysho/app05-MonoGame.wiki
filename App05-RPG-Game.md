@@ -13,26 +13,26 @@ or
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
-# General Game Requirements
+# My Game Requirements
 *The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 
 The game must contain the following basic general features
 ## Basic Features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-3. As the player proceeds their score can be increased by certain acts.
-4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-5. There should be graphical setting or background for the game.
+Game: Mercy’s Coins
+* Aim of the game is for the player to collect as many coins (bronze silver gold) as they can until the timers run out, and while the enemy also tried to steal the coins
+- there will be at least 10 coins placed in random positions
+* Breakdown: PLAYER
+- player can move up and down, left and right to get any coin (using space bar + arrows)
+- if player collides with coin, player gets points associated with the coin they get
+* Breakdown: ENEMY
+- enemy can move in any direction (without using space bar + arrow)
+- when enemy collides with a coin, enemy gains a score
+- if player and enemy collide with catching coins, player loses a life (player has 3 lives)
+- whoever gets the most points at the end of the game (between player and enemy) wins the game
 
 ## Advanced Features
-6. The game contains fixed objects such as walls, trees, rocks.
-7. The game should contain collision detection between the player object and other objects
-8. Some of the moving characters are animated.
-9. The game contains projectiles
-10. The game can spawn enemies
-## Outstanding Features
-11. The game contains sound effects
-12. The game contains music
+- The game contains sound effects
+- The game contains music
 
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
